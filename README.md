@@ -95,14 +95,12 @@ Instagram-Clone/
 
 
 
-👨‍💻 Author
-Field	Details
+Project Link
 
-Name	Sejal Kanam
-GitHub	sejalkanam90
-Email	sejalkanam7@gmail.com
+GitHub	https://github.com/sejalkanam90/html-css-chess_board.git
+
+👨‍💻 Author Name	Sejal Kanam
+Username	sejalkanam90
 
 📄 License
-Educational purpose only.
-
-
+This project is for educational purposes only.
