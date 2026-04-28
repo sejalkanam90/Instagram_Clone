@@ -97,10 +97,10 @@ Instagram-Clone/
 
 Project Link
 
-GitHub	https://github.com/sejalkanam90/html-css-chess_board.git
+GitHub https://github.com/sejalkanam90/Instagram_Clone.git
 
 👨‍💻 Author Name	Sejal Kanam
-Username	sejalkanam90
+    Username	   sejalkanam90
 
 📄 License
 This project is for educational purposes only.
